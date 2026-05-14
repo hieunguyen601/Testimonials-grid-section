@@ -1,0 +1,205 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(0, 0%, 81%);
+  font-family: "Barlow Semi Condensed", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.testimonials {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+  margin: 50px auto;
+}
+
+#quotation {
+  display: none;
+}
+
+.card_header {
+  display: flex;
+  gap: 20px;
+}
+
+.card_avatar {
+  height: 35px;
+  width: 35px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.card {
+  border-radius: 10px;
+  width: 100%;
+  max-width: 300px;
+  padding: 32px;
+  font-size: 13px;
+}
+
+.card_daniel {
+  background-color: hsl(263, 55%, 52%);
+  padding: 32px;
+}
+
+.card_jonathan {
+  background-color: hsl(217, 19%, 35%);
+  padding: 32px;
+}
+
+.card_jeanette {
+  background-color: hsl(0, 0%, 100%);
+  padding: 32px;
+}
+
+.card_patrick {
+  background-color: hsl(219, 29%, 14%);
+  padding: 32px;
+}
+
+.card_kira {
+  background-color: hsl(214, 17%, 92%);
+  padding: 32px;
+}
+
+.card_name {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.card_role {
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.card_headline {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 16px;
+}
+
+.card_quote {
+  font-size: 13px;
+  font-weight: 500;
+  margin-top: 16px;
+}
+
+.card_daniel .card_name {
+  color: hsl(0, 0%, 100%);
+}
+.card_daniel .card_role {
+  color: hsl(264, 82%, 80%);
+}
+.card_daniel .card_headline {
+  color: hsl(0, 0%, 100%);
+}
+.card_daniel .card_quote {
+  color: hsl(260, 100%, 95%);
+}
+
+.card_jonathan .card_name {
+  color: hsl(0, 0%, 100%);
+}
+.card_jonathan .card_role {
+  color: hsl(214, 17%, 92%);
+}
+.card_jonathan .card_headline {
+  color: hsl(0, 0%, 100%);
+}
+.card_jonathan .card_quote {
+  color: hsl(214, 17%, 92%);
+}
+
+.card_jeanette .card_name {
+  color: hsl(219, 29%, 14%);
+}
+.card_jeanette .card_role {
+  color: hsl(224, 10%, 45%);
+}
+.card_jeanette .card_headline {
+  color: hsl(219, 29%, 14%);
+}
+.card_jeanette .card_quote {
+  color: hsl(217, 19%, 35%);
+}
+
+.card_patrick .card_name {
+  color: hsl(0, 0%, 100%);
+}
+.card_patrick .card_role {
+  color: hsl(214, 17%, 92%);
+}
+.card_patrick .card_headline {
+  color: hsl(0, 0%, 100%);
+}
+.card_patrick .card_quote {
+  color: hsl(214, 17%, 92%);
+}
+
+.card_kira .card_name {
+  color: hsl(219, 29%, 14%);
+}
+.card_kira .card_role {
+  color: hsl(224, 10%, 45%);
+}
+.card_kira .card_headline {
+  color: hsl(219, 29%, 14%);
+}
+.card_kira .card_quote {
+  color: hsl(217, 19%, 35%);
+}
+
+@media (min-width: 768px) {
+  .testimonials {
+    display: grid;
+    margin: auto;
+    max-width: 1100px;
+    grid-template-areas:
+      "card_daniel card_daniel card_jonathan card_kira"
+      "card_jeanette card_patrick card_patrick card_kira";
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+  }
+
+  #quotation {
+    display: block;
+    position: absolute;
+    z-index: -1;
+    right: 60px;
+    top: 1px;
+  }
+
+  .card {
+    max-width: none;
+  }
+
+  .card_daniel {
+    grid-area: card_daniel;
+    z-index: 1;
+    position: relative;
+  }
+
+  .card_jonathan {
+    grid-area: card_jonathan;
+  }
+
+  .card_jeanette {
+    grid-area: card_jeanette;
+  }
+
+  .card_patrick {
+    grid-area: card_patrick;
+  }
+
+  .card_kira {
+    grid-area: card_kira;
+  }
+}
